@@ -1,0 +1,97 @@
+{
+  "best_metric": null,
+  "best_model_checkpoint": null,
+  "epoch": 2.0,
+  "eval_steps": 500,
+  "global_step": 5432,
+  "is_hyper_param_search": false,
+  "is_local_process_zero": true,
+  "is_world_process_zero": true,
+  "log_history": [
+    {
+      "epoch": 0.18,
+      "learning_rate": 4.539764359351989e-05,
+      "loss": 0.1641,
+      "step": 500
+    },
+    {
+      "epoch": 0.37,
+      "learning_rate": 4.0795287187039766e-05,
+      "loss": 0.1439,
+      "step": 1000
+    },
+    {
+      "epoch": 0.55,
+      "learning_rate": 3.619293078055965e-05,
+      "loss": 0.1303,
+      "step": 1500
+    },
+    {
+      "epoch": 0.74,
+      "learning_rate": 3.159057437407953e-05,
+      "loss": 0.1003,
+      "step": 2000
+    },
+    {
+      "epoch": 0.92,
+      "learning_rate": 2.698821796759941e-05,
+      "loss": 0.0673,
+      "step": 2500
+    },
+    {
+      "epoch": 1.0,
+      "eval_cer": 0.017216745249321333,
+      "eval_loss": 0.039204053580760956,
+      "eval_runtime": 793.9788,
+      "eval_samples_per_second": 3.04,
+      "eval_steps_per_second": 0.305,
+      "step": 2716
+    },
+    {
+      "epoch": 1.1,
+      "learning_rate": 2.2385861561119295e-05,
+      "loss": 0.0394,
+      "step": 3000
+    },
+    {
+      "epoch": 1.29,
+      "learning_rate": 1.7783505154639177e-05,
+      "loss": 0.029,
+      "step": 3500
+    },
+    {
+      "epoch": 1.47,
+      "learning_rate": 1.3181148748159059e-05,
+      "loss": 0.0194,
+      "step": 4000
+    },
+    {
+      "epoch": 1.66,
+      "learning_rate": 8.57879234167894e-06,
+      "loss": 0.0109,
+      "step": 4500
+    },
+    {
+      "epoch": 1.84,
+      "learning_rate": 3.976435935198822e-06,
+      "loss": 0.0065,
+      "step": 5000
+    },
+    {
+      "epoch": 2.0,
+      "eval_cer": 0.004357765395056437,
+      "eval_loss": 0.007020164281129837,
+      "eval_runtime": 781.9071,
+      "eval_samples_per_second": 3.087,
+      "eval_steps_per_second": 0.309,
+      "step": 5432
+    }
+  ],
+  "logging_steps": 500,
+  "max_steps": 5432,
+  "num_train_epochs": 2,
+  "save_steps": 500,
+  "total_flos": 3.2511494978392818e+19,
+  "trial_name": null,
+  "trial_params": null
+}
