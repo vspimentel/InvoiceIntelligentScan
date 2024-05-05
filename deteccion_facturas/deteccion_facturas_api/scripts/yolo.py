@@ -1,10 +1,9 @@
 from ultralytics import YOLO
 from PIL import ImageDraw
-from common import fix_image_rotation
 
 class Yolo:
     def __init__(self):
-        self.yolo = YOLO('deteccion_facturas_api/models/yolo.pt')
+        self.yolo = YOLO('deteccion_facturas\deteccion_facturas_api\models\yolo.pt')
         print('Yolo loaded')
         
     def __call__(self, image):

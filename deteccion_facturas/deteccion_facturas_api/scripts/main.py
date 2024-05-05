@@ -3,7 +3,7 @@ from yolo import Yolo
 from trocr import TrOCR
 from layoutlm import LayoutLM
 from bert import BERT
-from common import procces_request
+from common import process_request
 
 
 yolo = Yolo()
@@ -15,11 +15,11 @@ app = Flask(__name__)
 
 @app.route('/', methods=['POST'])
 def post_route():
-    image = procces_request(request)
+    image = process_request(request)
     boxes, classes = yolo(image)
-    text, isHadwritten = ocr(image, boxes, classes)
-    predictions = layoutlm(image, boxes, text, isHadwritten)
-    data = bert(text, predictions, boxes, isHadwritten)
+    text, isHandwritten = ocr(image, boxes, classes)
+    predictions = layoutlm(image, boxes, text, isHandwritten)
+    data = bert(text, predictions, boxes, isHandwritten)
     return jsonify(data)
 
 if __name__ == "__main__":

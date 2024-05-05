@@ -21,7 +21,7 @@ class _ImagePickState extends State<ImagePick> {
   bool isDisabled = true;
   int? error;
   Map<String, dynamic>? responseMap;
-  String urlSring = 'https://fl33tglz-5000.brs.devtunnels.ms/';
+  String urlString = 'https://xlf0fgzd-5000.brs.devtunnels.ms/';
   bool isLoading = false;
 
   @override
@@ -31,7 +31,7 @@ class _ImagePickState extends State<ImagePick> {
         backgroundColor: Styles.myColors['dark_red'],
         title: Center(
           child: Row(mainAxisAlignment: MainAxisAlignment.end, children: [
-            Text('Extraccion de Datos',
+            Text('Extracción de Datos',
                 style: TextStyle(
                     fontFamily: 'Montserrat',
                     color: Styles.myColors['white'],
@@ -172,7 +172,7 @@ class _ImagePickState extends State<ImagePick> {
                                           ),
                                           IconButton(
                                               onPressed: () {
-                                                pickFromGalery();
+                                                pickFromGallery();
                                               },
                                               icon: Icon(
                                                   Icons.image_search_outlined,
@@ -225,7 +225,7 @@ class _ImagePickState extends State<ImagePick> {
     );
   }
 
-  void pickFromGalery() async {
+  void pickFromGallery() async {
     final pickedImage =
         await ImagePicker().pickImage(source: ImageSource.gallery);
     setState(() {
@@ -248,7 +248,7 @@ class _ImagePickState extends State<ImagePick> {
       isLoading = true;
       responseMap = null;
     });
-    final url = Uri.parse(urlSring);
+    final url = Uri.parse(urlString);
     final request = http.MultipartRequest('POST', url);
     request.files.add(await http.MultipartFile.fromPath('image', image.path));
     final client = http.Client();

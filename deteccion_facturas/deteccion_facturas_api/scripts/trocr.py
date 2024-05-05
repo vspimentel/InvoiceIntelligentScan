@@ -8,7 +8,7 @@ class TrOCR:
         self.ocr = VisionEncoderDecoderModel.from_pretrained("microsoft/trocr-large-stage1").to('cuda')
         print('TrOCR-PRT loaded')
         self.icr_processor = TrOCRProcessor.from_pretrained("microsoft/trocr-large-handwritten")
-        self.icr = VisionEncoderDecoderModel.from_pretrained("deteccion_facturas_api/models/trocr_hw").to('cuda')
+        self.icr = VisionEncoderDecoderModel.from_pretrained("deteccion_facturas/deteccion_facturas_api/models/trocr_hw").to('cuda')
         print('TrOCR-HW loaded')
 
     def __call__(self, image, bboxes, classes):

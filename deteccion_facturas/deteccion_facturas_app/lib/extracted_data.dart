@@ -76,7 +76,7 @@ class _ExtractedDataState extends State<ExtractedData> {
         backgroundColor: Styles.myColors['dark_red'],
         title: Center(
           child: Row(mainAxisAlignment: MainAxisAlignment.end, children: [
-            Text('Extraccion de Datos',
+            Text('Extracción de Datos',
                 style: TextStyle(
                     fontFamily: 'Montserrat',
                     color: Styles.myColors['white'],
@@ -148,7 +148,7 @@ class _ExtractedDataState extends State<ExtractedData> {
                             SizedBox(
                               width: 270,
                               child: Text(
-                                'Datos extraidos',
+                                'Datos extraídos',
                                 style: TextStyle(
                                     color: Styles.myColors['dark_red'],
                                     fontSize: 17,
@@ -565,7 +565,7 @@ class _ExtractedDataState extends State<ExtractedData> {
                                           MainAxisAlignment.spaceBetween,
                                       children: [
                                         Text(
-                                          'Importe de credito fiscal',
+                                          'Importe de crédito fiscal',
                                           style: TextStyle(
                                               fontSize: 12,
                                               fontFamily: 'Montserrat',

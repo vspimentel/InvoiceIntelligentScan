@@ -4,7 +4,7 @@ from transformers import pipeline
 
 class BERT:
     def __init__(self):
-        self.bert = pipeline("token-classification", model='deteccion_facturas_api/models/bert', aggregation_strategy="simple")
+        self.bert = pipeline("token-classification", model='deteccion_facturas/deteccion_facturas_api/models/bert', aggregation_strategy="simple")
         print('BERT loaded')
 
     def __call__(self, texts, predictions, boxes, isHandwritten):

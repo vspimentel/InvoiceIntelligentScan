@@ -1,0 +1,29 @@
+{
+  "cSpell.words": [
+    "albumentations",
+    "ARGB",
+    "autocontrast",
+    "bboxes",
+    "bert",
+    "CUDA",
+    "Defocus",
+    "deteccion",
+    "exif",
+    "fluttertoast",
+    "getexif",
+    "imread",
+    "imwrite",
+    "jsonify",
+    "layoutlm",
+    "lmbox",
+    "pytesseract",
+    "rectanglelabels",
+    "rects",
+    "RGBO",
+    "straug",
+    "tesseract",
+    "trocr",
+    "ultralytics",
+    "yolo"
+  ]
+}

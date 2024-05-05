@@ -1,8 +1,8 @@
 from straug.warp import Distort
-from straug.geometry import Perspective, Rotate
-from straug.blur import DefocusBlur, MotionBlur
-from straug.weather import Snow, Shadow
-from straug.camera import Contrast, JpegCompression
+from straug.geometry import Perspective
+from straug.blur import DefocusBlur
+from straug.weather import Snow
+from straug.camera import Contrast
 
 def apply_augmentation(img, name, text, annotations):
     aug_img = Perspective()(img)

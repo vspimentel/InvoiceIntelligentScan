@@ -13,7 +13,7 @@ def fix_image_rotation(image):
             image = image.rotate(90, expand=True)
     return image
 
-def procces_request(request):
+def process_request(request):
     sent_image = request.files['image']
     image_data = sent_image.read()
     image = Image.open(BytesIO(image_data))

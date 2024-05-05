@@ -4,10 +4,10 @@ from transformers import LayoutLMv3Processor
 
 class LayoutLM:
     def __init__(self):
-        self.kie_hw_processor = LayoutLMv3Processor.from_pretrained("deteccion_facturas_api/models/layout_hw", apply_ocr=False)
-        self.kie_hw = LayoutLMv3ForTokenClassification.from_pretrained("deteccion_facturas_api/models/layout_hw")
-        self.kie_pt_processor = LayoutLMv3Processor.from_pretrained("deteccion_facturas_api/models/layout_pt", apply_ocr=False)
-        self.kie_pt = LayoutLMv3ForTokenClassification.from_pretrained("deteccion_facturas_api/models/layout_pt")
+        self.kie_hw_processor = LayoutLMv3Processor.from_pretrained("deteccion_facturas/deteccion_facturas_api/models/layout_hw", apply_ocr=False)
+        self.kie_hw = LayoutLMv3ForTokenClassification.from_pretrained("deteccion_facturas/deteccion_facturas_api/models/layout_hw")
+        self.kie_pt_processor = LayoutLMv3Processor.from_pretrained("deteccion_facturas/deteccion_facturas_api/models/layout_pt", apply_ocr=False)
+        self.kie_pt = LayoutLMv3ForTokenClassification.from_pretrained("deteccion_facturas/deteccion_facturas_api/models/layout_pt")
         print('KIE loaded')
        
     def __call__(self, image, bboxes, text, isHandwritten):
